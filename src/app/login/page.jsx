@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/contexts/auth-context';
+import { HostingNotice } from '@/components/layout/hosting-notice';
 import { GoldenButton } from '@/components/ui/golden-button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -39,8 +40,9 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#000000] text-white">
-      <div className="mx-auto flex min-h-screen w-full max-w-xl items-center justify-center px-4 py-10">
+    <div className="flex min-h-dvh flex-col bg-[#000000] text-white">
+      <HostingNotice />
+      <div className="mx-auto flex w-full max-w-xl flex-1 items-center justify-center px-4 py-10">
         <div className="w-full overflow-hidden rounded-lg border border-[#f4c21b]/35 bg-[#151515] p-6 shadow-2xl shadow-black/50 sm:p-10">
             <div className="mb-8 text-center">
               <div className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-lg border border-[#f4c21b]/40 bg-black">
